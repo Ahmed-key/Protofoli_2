@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- عدلت هنا -->
+  <meta name="viewport" content="width=1280">
+  <title>Ahmed Yasser Aziz Ali | Cybersecurity Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+    body { font-family: 'Share Tech Mono', monospace; background-color: #0a0a0a; color: #f0f0f0; }
+    .cyber-font { font-family: 'Share Tech Mono', monospace; }
+    .section { padding: 100px 0; }
+    .cyber-card { background: rgba(255,255,255,0.05); border: 1px solid #00ff99; border-radius: 12px; padding: 20px; transition: all 0.3s ease; }
+    .cyber-card:hover { transform: translateY(-5px); box-shadow: 0 0 20px #00ff99; }
+    .glitch { position: relative; color: #00ff99; font-size: 3rem; text-shadow: 2px 2px #ff00ff; }
+    .floating-icon { animation: float 3s ease-in-out infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .typing-effect { overflow: hidden; border-right: .15em solid #00ff99; white-space: nowrap; animation: typing 4s steps(40, end), blink-caret .75s step-end infinite; }
+    @keyframes typing { from { width: 0 } to { width: 100% } }
+    @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: #00ff99; } }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-black bg-opacity-80 z-50">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-green-400 cyber-font text-2xl">Portfolio</div>
+      <div class="space-x-6">
+        <a href="#about" class="text-green-400 hover:text-white">About</a>
+        <a href="#experience" class="text-green-400 hover:text-white">Experience</a>
+        <a href="#projects" class="text-green-400 hover:text-white">Projects</a>
+        <a href="#contact" class="text-green-400 hover:text-white">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Me Section -->
+  <section id="about" class="section pt-20">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <div class="typing-effect cyber-font text-xl text-green-400 mb-6">Network Security & Cybersecurity Engineer</div>
+        <h1 class="glitch cyber-font mb-6 mt-12" data-text="AHMED YASSER AZIZ ALI">AHMED YASSER AZIZ ALI</h1>
+      </div>
+      <div class="max-w-3xl mx-auto text-center">
+        <p class="text-lg text-gray-300">Passionate cybersecurity enthusiast and aspiring security engineer with a strong foundation in communication engineering, penetration testing, and cloud security. Dedicated to learning and contributing to global digital safety.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section bg-gray-900">
+    <div class="container mx-auto px-4">
+      <h2 class="cyber-font text-4xl text-center mb-12 text-green-400">
+        <i class="fas fa-user-shield mr-4"></i>EXPERIENCE
+      </h2>
+      <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+        <div class="cyber-card">
+          <h3 class="cyber-font text-2xl mb-4 text-green-400">Years of Experience</h3>
+          <p class="text-gray-300">0 Years Experience</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-2xl mb-4 text-green-400">Completed Projects</h3>
+          <p class="text-gray-300">7 Security Projects</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container mx-auto px-4">
+      <h2 class="cyber-font text-4xl text-center mb-12 text-green-400">
+        <i class="fas fa-project-diagram mr-4"></i>PROJECTS
+      </h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">IDM Clone (Python)</h3>
+          <p class="text-gray-300">Advanced download manager with GUI, video detection, pause/resume, and modern design.</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">GNU Radio Signal Block</h3>
+          <p class="text-gray-300">Embedded Python block generating high-quality sine wave combinations based on input signals.</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">Metasploitable2 Exploitation</h3>
+          <p class="text-gray-300">Performed full penetration testing, Nmap scanning, and service enumeration.</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">802.1X ISE Lab</h3>
+          <p class="text-gray-300">Configured Cisco ISE with supplicant device for authentication testing.</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">ASA Firewall Configuration</h3>
+          <p class="text-gray-300">Configured GigabitEthernet0/1 as inside interface with security policies.</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">Fortigate VPN Deployment</h3>
+          <p class="text-gray-300">Created IPSec VPN tunnels between branches and validated connectivity.</p>
+        </div>
+        <div class="cyber-card">
+          <h3 class="cyber-font text-xl mb-2 text-green-400">Social Engineering Awareness</h3>
+          <p class="text-gray-300">Developed a 7-slide presentation about social engineering threats and countermeasures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container mx-auto px-4">
+      <h2 class="cyber-font text-4xl text-center mb-12 text-green-400">
+        <i class="fas fa-envelope mr-4"></i>CONTACT
+      </h2>
+      
+      <div class="max-w-4xl mx-auto">
+        <div class="cyber-card text-center">
+          <div class="text-6xl text-green-400 mb-8">
+            <i class="fas fa-satellite-dish floating-icon"></i>
+          </div>
+          <h3 class="cyber-font text-2xl mb-8 text-green-400">Let's Connect & Secure the Digital World</h3>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div class="cyber-card bg-opacity-50">
+              <div class="text-3xl text-blue-400 mb-4">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h4 class="cyber-font text-lg mb-2 text-blue-400">Email</h4>
+              <a href="mailto:engahmedmido111@gmail.com" class="text-sm">engahmedmido111@gmail.com</a>
+            </div>
+            <div class="cyber-card bg-opacity-50">
+              <div class="text-3xl text-green-400 mb-4">
+                <i class="fas fa-phone"></i>
+              </div>
+              <h4 class="cyber-font text-lg mb-2 text-green-400">Phone</h4>
+              <p class="text-sm">01113286013</p>
+            </div>
+            <div class="cyber-card bg-opacity-50">
+              <div class="text-3xl text-purple-400 mb-4">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <h4 class="cyber-font text-lg mb-2 text-purple-400">LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/ahmed-yasser-aziz-ali" target="_blank" class="text-sm">linkedin.com/in/ahmed-yasser-aziz-ali</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
